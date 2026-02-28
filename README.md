@@ -1,4 +1,4 @@
-# 🤖 RAG Chat — Streamlit Frontend
+# 🤖 RAG Chat - Streamlit Frontend
 
 Production-grade **Streamlit** frontend for a [FastAPI + Ollama + pgvector] Retrieval-Augmented Generation system.
 
@@ -7,20 +7,20 @@ Production-grade **Streamlit** frontend for a [FastAPI + Ollama + pgvector] Retr
 ## Prerequisites
 
 - **Python 3.10+**
-- **Running backend** — the FastAPI RAG API at `http://localhost:8000` (or your custom URL)
+- **Running backend** - the FastAPI RAG API: `https://github.com/samshad/fastapi-ollama-rag`
 - *(Optional)* **Docker** for containerised deployment
 
 ## Quick Start
 
 ```bash
-# 1 — Clone & configure
+# 1 - Clone & configure
 git clone <repo-url> && cd Rag-App-Frontend
-cp .env.example .env          # edit API_BASE_URL if your backend is elsewhere
+cp .env.example .env          # edit API_BASE_URL
 
-# 2 — Install
+# 2 - Install
 pip install -r requirements.txt
 
-# 3 — Run
+# 3 - Run
 streamlit run app.py
 ```
 
@@ -130,4 +130,4 @@ Internal constants in `config.py`:
 
 ## License
 
-MIT
+This project is licensed under the [MIT License](LICENSE).
