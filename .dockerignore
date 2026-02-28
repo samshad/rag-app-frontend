@@ -1,0 +1,47 @@
+# ── Python ────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+
+# ── Virtual environments ─────────────────────────────────────────────
+.venv/
+venv/
+env/
+
+# ── IDE ───────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Environment / Secrets ────────────────────────────────────────────
+.env
+.env.*
+.streamlit/secrets.toml
+
+# ── Git ───────────────────────────────────────────────────────────────
+.git/
+.gitignore
+
+# ── Docker (prevent recursive copy) ──────────────────────────────────
+.dockerignore
+Dockerfile
+docker-compose.yml
+
+# ── Tests / Docs (not needed at runtime) ─────────────────────────────
+tests/
+*.md
+LICENSE
+docs/openapi.json
+docs/FRONTEND_INTEGRATION_SPEC.md
+streamlit-frontend-prompt.md
+
+# ── OS ────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db

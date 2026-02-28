@@ -1,0 +1,16 @@
+.env
+.env.local
+__pycache__/
+*.pyc
+*.pyo
+.vscode/
+.idea/
+.venv/
+venv/
+*.egg-info/
+.streamlit/secrets.toml
+.pytest_cache/
+.coverage
+.DS_Store
+Thumbs.db
+
